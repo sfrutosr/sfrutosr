@@ -10,6 +10,7 @@ Construyo utilidades ligeras, gratuitas y 100 % *client-side* (**0 cookies · 0 
 
 - **[sergiofrutos.es](https://sergiofrutos.es/)** — Web personal con estética minimalista, atajos de teclado (`1`–`6`, `T`, `Cmd + K`) y enlaces verificados.
 - **[blog.sergiofrutos.es](https://blog.sergiofrutos.es/)** — Blog personal hecho con Hugo + PaperMod sobre tecnología cotidiana, privacidad, operaciones y movilidad eléctrica.
+- **[dieticia.com](https://dieticia.com/)** — Web profesional y blog divulgativo sobre nutrición y alimentación saludable, construido con HTML5/CSS3/Vanilla JS y Hugo + PaperMod.
 - **[Crypto.com Fiscal ES](https://sfrutosr.github.io/cryptocom-fiscal-es/)** — Herramienta *open source* ejecutada 100 % en local para calcular el IRPF en España (criterio FIFO y casillas de Renta Web AEAT) a partir de CSVs de Crypto.com.
 - **[Calculadora de Maratón (`/pace/`)](https://sergiofrutos.es/pace/)** — Planificador de ritmos, parciales y estrategia de carrera camino al Maratón de Madrid 2027.
 - **[Ahora (`/now/`)](https://sergiofrutos.es/now/)** — Qué estoy leyendo, escuchando y preparando actualmente.
