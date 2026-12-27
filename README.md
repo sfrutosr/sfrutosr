@@ -26,8 +26,8 @@ Construyo utilidades ligeras, gratuitas y 100 % *client-side* (**0 cookies · 0 
 
 ### 📫 Dónde encontrarme
 
-[![Web](https://img.shields.io/badge/Web-sergiofrutos.es-262729?style=flat-square)](https://sergiofrutos.es/)
-[![Blog](https://img.shields.io/badge/Blog-blog.sergiofrutos.es-414ec6?style=flat-square)](https://blog.sergiofrutos.es/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-sergiofrutos-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sergiofrutos)
-[![Mastodon](https://img.shields.io/badge/Mastodon-@sergiofrutos-6364FF?style=flat-square&logo=mastodon&logoColor=white)](https://mastodon.social/@sergiofrutos)
-[![X](https://img.shields.io/badge/X-@sfrutosr-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/sfrutosr)
+[![Web](./badges/web.svg)](https://sergiofrutos.es/)
+[![Blog](./badges/blog.svg)](https://blog.sergiofrutos.es/)
+[![LinkedIn](./badges/linkedin.svg)](https://www.linkedin.com/in/sergiofrutos)
+[![Mastodon](./badges/mastodon.svg)](https://mastodon.social/@sergiofrutos)
+[![X](./badges/x.svg)](https://x.com/sfrutosr)
